@@ -1,12 +1,19 @@
 # WiFi Diagnostic Wizard & NOC Operations Center ⚡
 
-[![Live Demo](https://img.shields.io/badge/demo-github--pages-10b981?style=for-the-badge&logo=github)](https://kanishk-upadhyay.github.io/wifi/)
+[![GitHub Pages](https://img.shields.io/badge/demo-github--pages-10b981?style=for-the-badge&logo=github)](https://kanishk-upadhyay.github.io/wifi/)
+[![Surge Edge](https://img.shields.io/badge/demo-surge.sh-38bdf8?style=for-the-badge)](https://kanishk-wifi.surge.sh/)
 [![React 19](https://img.shields.io/badge/React-19.2-61dafb?style=for-the-badge&logo=react)](https://react.dev/)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind-v4.0-38bdf8?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer%20Motion-12.0-ff0055?style=for-the-badge&logo=framer)](https://www.framer.com/motion/)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
 A high-performance in-browser client network diagnostics engine, ISP self-healing decision tree, and emergency offline recovery manual. Built with **React 19**, **Web APIs** (Performance, Fetch, Network Information), and **Framer Motion**, featuring both **Modern Expressive Light** and **NOC (Network Operations Center) Dark Mode**.
+
+<p>
+  <b>Live Deployments:</b>
+  <a href="https://kanishk-upadhyay.github.io/wifi/"><b>GitHub Pages Production Mirror</b></a> •
+  <a href="https://kanishk-wifi.surge.sh/"><b>Surge Standby Edge</b></a>
+</p>
 
 ---
 
