@@ -28,7 +28,7 @@ export async function pingProbe(endpoint, timeoutMs = 2500) {
     clearTimeout(timeoutId);
     const duration = Math.round(performance.now() - start);
     return Math.max(1, duration);
-  } catch (err) {
+  } catch {
     clearTimeout(timeoutId);
     try {
       const getStart = performance.now();

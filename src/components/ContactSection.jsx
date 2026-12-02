@@ -25,6 +25,8 @@ export const ContactSection = ({ theme = 'noc' }) => {
   return (
     <section className="max-w-4xl mx-auto w-full my-16 px-4" id="contact-support-section">
       <div className={`rounded-2xl p-8 lg:p-12 text-center transition-all duration-200 shadow-xl border ${
+        attention ? 'ring-2 ring-cyan-400 ring-offset-2 ring-offset-transparent ' : ''
+      }${
         isNoc
           ? 'bg-slate-900 border-slate-800 text-white'
           : 'bg-white border-slate-200 text-slate-900'

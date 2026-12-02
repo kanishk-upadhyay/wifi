@@ -5,7 +5,6 @@ import IspDecisionTree from './IspDecisionTree';
 
 export const WifiProvider = ({
   theme = 'light',
-  onOpenCheatSheet,
 }) => {
   const isNoc = theme === 'noc';
   const [step, setStep] = useState(1);
